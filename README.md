@@ -2,6 +2,9 @@
 
 独立纯前端网页，在浏览器本地美化、压缩与校验 JSON，不依赖登录、后端接口或原站点，数据不会上传服务器。
 
+- 在线使用（GitHub Pages，公开免登录）：https://bobubaby.github.io/json-format/
+- 源码仓库：https://github.com/bobubaby/json-format
+
 ## 功能
 
 - 左右双栏实时格式化，键、字符串、数字、字面量、括号分色高亮
@@ -26,3 +29,8 @@ npm run preview  # http://localhost:4200
 
 - GitHub Pages：推送到 `main` 分支后由 `.github/workflows/deploy-pages.yml` 自动构建并发布 `dist/`
 - 构建产物为纯静态 HTML / JS / CSS，可托管到任何静态站点服务
+
+## 相关项目
+
+- [文本代码比对（text-code-diff）](https://github.com/bobubaby/text-code-diff) — 同样本地运行、免登录的文本与代码逐行比对工具，支持语法高亮、同步滚动与双向采用
+  - 在线使用：https://bobubaby.github.io/text-code-diff/
